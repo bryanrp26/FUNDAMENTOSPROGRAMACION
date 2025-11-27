@@ -1,0 +1,14 @@
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/bin/Debug/net9.0/TEMA2
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/bin/Debug/net9.0/TEMA2.deps.json
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/bin/Debug/net9.0/TEMA2.runtimeconfig.json
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/bin/Debug/net9.0/TEMA2.dll
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/bin/Debug/net9.0/TEMA2.pdb
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.AssemblyInfoInputs.cache
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.AssemblyInfo.cs
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.csproj.CoreCompileInputs.cache
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.dll
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/refint/TEMA2.dll
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.pdb
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/TEMA2.genruntimeconfig.cache
+/Users/bpadilla/DAW2526/FUNDAMENTOSPROGRAMACION/NET/TEMA2/obj/Debug/net9.0/ref/TEMA2.dll

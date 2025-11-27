@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="EJEMPLOS_ARRAY/EJEMPLOS_ARRAY.csproj" />
+  <Project Path="EJERCICIO_IF/EJERCICIO_IF.csproj" />
+  <Project Path="ESTRUCTURAS/ESTRUCTURAS.csproj" />
+  <Project Path="TAREAEVAULABLE1/TAREAEVAULABLE1.csproj" />
+  <Project Path="TEMA1/TEMA1.csproj" />
+  <Project Path="TEMA2/TEMA2.csproj" />
+</Solution>
