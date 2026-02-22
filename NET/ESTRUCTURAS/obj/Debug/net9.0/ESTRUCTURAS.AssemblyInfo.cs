@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ESTRUCTURAS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1062a63c1c016dc07d4643e5542413a71c3934e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ESTRUCTURAS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ESTRUCTURAS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
